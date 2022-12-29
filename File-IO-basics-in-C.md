@@ -8,8 +8,6 @@
 1. File IO functions were provided in stdio.h header file.
 2. IO functionality descends from a "portable I/O package" written by Mike Lesk at Bell Labs in the early 1970s.
 
-### Use cases
-
 
 ### Features
 Following are the **four major** features of file io-
@@ -29,5 +27,3 @@ Following are the **four major** features of file io-
 ### Alternative
 1. C++ iostream library is one alternative but it is still somewhere dependent on stdio library.
 2. SFIO library is an another alternative from AT&T Bell Laboratories. This library was introduced in 1991, aimed to avoid inconsistencies, unsafe practices and inefficiencies in the design of stdio.
-
-### Outcome
