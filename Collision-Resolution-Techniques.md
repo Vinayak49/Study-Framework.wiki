@@ -25,8 +25,8 @@ When a collision is encountered, we use following techniques to resolve those co
 ## 2. Open Addressing
 **1. Linear probing**-
   1. If a collision is met, then the new element is put at the just next position of the current key in the hash table.
-  2. If **l = h(k)** is Hash function and we have a collision.
-  3. Then new position will follow **L(new) = (L+i) mod m**
+  2. If **L = h(k)** is Hash function and we have a collision.
+  3. Then new position will follow **L(new) = (L+i) mod m** [L = position and i = number of collisions]
   4. Mod is used because if we reach the last index file facing collisions we can go to first element again.
   5. Problem was Primary clustering, thus quadratic probing was introduced.
 
