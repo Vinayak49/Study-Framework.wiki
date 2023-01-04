@@ -14,4 +14,42 @@ For reliable transmission of data, we need to detect the errors in transmission 
 
 **Variety of Use Cases**
 1. Error Detection - Error detection involves checking whether any error has occurred or not. The number of error bits and the type of error does not matter.
-2. Error correction involves ascertaining the exact number of bits that has been corrupted and the location of the corrupted bits/
+2. Error correction involves ascertaining the exact number of bits that has been corrupted and the location of the corrupted bits.
+
+**Features and Properties**
+1. Single Parity Check-
+    1. A parity bit is appended to the data to check for the error.
+    2. In the binary data we append either a '1' or '0' to make the count of 1s in the data either even or odd.
+    3. If the data has some error the count of 1s will change from odd to even or even to odd.
+    4. Thus we can find Detect Error.
+    5. Making the count of 1s even is called as even parity.
+    6. Making the count of 1s odd is called as odd parity.
+
+2. Cyclic Redundancy check-
+    1. Based on Binary Division.
+    2. Redundant bits are added to the actual message.
+    3. An polynomial called CRC generator is passed.
+    4. Now the message is divided with the help of CRC generator.
+    5. Remainder of division replaces the previously added redundant bits.
+    6. This message is sent to the receiver.
+    7. Receiver divides the message with the key and if the remainder is 0 then data is error free.
+
+3. Checksum
+    1. We divide message into m bits.
+    2. Find their 1s complement.
+    3. Obtained value is checksum.
+    4. We send checksum along with the message.
+    5. Receiver again divides the message into m bits.
+    6. Value is added to checksum.
+    7. If answer is 0 then no error else there is some error.
+
+**Constraints and Limitations**
+1. Single Parity Check-
+    1. It can only detect single-bit errors which are very rare.
+    2. If two bits are interchanged, then it cannot detect the errors.
+
+2. Cyclic Redundancy check- 
+Multiple bit errors might result in a false positive validation of the corrupted data.
+
+3. Checksum- 
+CRC is considered better than checksum.
