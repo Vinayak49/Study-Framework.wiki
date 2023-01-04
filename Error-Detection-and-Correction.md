@@ -10,13 +10,15 @@ For reliable transmission of data, we need to detect the errors in transmission 
 2. Error correction
     1. Automatic Repeat Request
     2. Forward Error Correction
-    3. Hybrid Schemes
+   
 
 **Variety of Use Cases**
 1. Error Detection - Error detection involves checking whether any error has occurred or not. The number of error bits and the type of error does not matter.
 2. Error correction involves ascertaining the exact number of bits that has been corrupted and the location of the corrupted bits.
 
 **Features and Properties**
+
+Error Detection-
 1. Single Parity Check-
     1. A parity bit is appended to the data to check for the error.
     2. In the binary data we append either a '1' or '0' to make the count of 1s in the data either even or odd.
@@ -43,13 +45,30 @@ For reliable transmission of data, we need to detect the errors in transmission 
     6. Value is added to checksum.
     7. If answer is 0 then no error else there is some error.
 
+Error Correction:
+1. Automatic Repeat Request-
+    1. In this process we resend the data after a time out or in case of a lost packet to correct the errors in transmission.
+    2. There are three types of ARQs-
+        1. Stop and Wait ARQ
+        2. Go Back N ARQ 
+        3. Selective Repeat
+
 **Constraints and Limitations**
+
+Error Detection
 1. Single Parity Check-
     1. It can only detect single-bit errors which are very rare.
     2. If two bits are interchanged, then it cannot detect the errors.
 
 2. Cyclic Redundancy check- 
-Multiple bit errors might result in a false positive validation of the corrupted data.
+    1. Multiple bit errors might result in a false positive validation of the corrupted data.
 
-3. Checksum- 
-CRC is considered better than checksum.
+3. Checksum-
+    1. Multiple bit errors might result in a false positive validation of the corrupted data. 
+    1. CRC is considered better than checksum.
+
+Error Correction
+1. Automatic Repeat Request-
+    1. In stop and wait one had to wait for one packet to complete and also sending ack every time increases congestion.
+    2. Then GBN was introduced that kept a timer and used to send 1 ack for all the packets received during that time. But if one packet is lost, the whole window size of timer had to be sent again. Thus selective repeat was introduced.
+    3. Selective repeats sends ack for particular packet that was lost and not the whole window.
