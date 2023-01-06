@@ -52,6 +52,14 @@ Error Correction:
         1. Stop and Wait ARQ
         2. Go Back N ARQ 
         3. Selective Repeat
+2. Hamming code- 
+    1. Given by R.W. Hamming.
+    2. Generally we use 7 bit hamming code. Out of them 4 bits are data bits and 3 bits are parity bits.
+    3. 2^n (where n=0 to n) are positions for parity bits.
+    4. Rest is filled with data bits.
+    5. Values of parity bits are filled based on data bits and type of parity.
+    6. Error can be detected with help of parity bits.
+    7. Also the parity bits determine the location of error.
 
 **Constraints and Limitations**
 
@@ -59,11 +67,8 @@ Error Detection
 1. Single Parity Check-
     1. It can only detect single-bit errors which are very rare.
     2. If two bits are interchanged, then it cannot detect the errors.
+anged, then it cannot detect the errors.
 
-2. Cyclic Redundancy check- 
-    1. Multiple bit errors might result in a false positive validation of the corrupted data.
-
-3. Checksum-
     1. Multiple bit errors might result in a false positive validation of the corrupted data. 
     1. CRC is considered better than checksum.
 
@@ -72,3 +77,6 @@ Error Correction
     1. In stop and wait one had to wait for one packet to complete and also sending ack every time increases congestion.
     2. Then GBN was introduced that kept a timer and used to send 1 ack for all the packets received during that time. But if one packet is lost, the whole window size of timer had to be sent again. Thus selective repeat was introduced.
     3. Selective repeats sends ack for particular packet that was lost and not the whole window.
+
+2. Hamming code-
+    1. Only single bit errors can be detected.
