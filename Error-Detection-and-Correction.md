@@ -9,7 +9,7 @@ For reliable transmission of data, we need to detect the errors in transmission 
  
 2. Error correction
     1. Automatic Repeat Request
-    2. Forward Error Correction
+    2. Hamming code
    
 
 **Variety of Use Cases**
