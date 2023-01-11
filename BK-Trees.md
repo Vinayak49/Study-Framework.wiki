@@ -1,18 +1,3 @@
-Fuzzy String Search
-
-Proposed in 1973 to improve time complexity for FUZZY STRING searches.
-Walter Austin Burkhard and Robert M. Keller
-
-Earlier, every mispelled word had to be matched with every word in dictionary.
-
-First we need to understand Levenshtein distance method
-1. Replace  Drill -> drill     D replaced by d
-2. Remove   Reel -> eel        R removed
-3. Add      car-> care         e added 
-all example are 1 Levenshtein distance away.
-
-There cant be two children with same Levenshtein distance
-
 ### Problem Statement
 A string matching algorithm is needed which can match two strings even if they are not exactly same but are close to same.
 
@@ -46,6 +31,16 @@ BK tree or Burkhard-Keller tree was invented by Walter Austin Burkhard and Rober
 
 A blog comparing different fuzzy search algorithms.
  https://towardsdatascience.com/symspell-vs-bk-tree-100x-faster-fuzzy-string-search-spell-checking-c4f10d80a078#:~:text=Use%20SymSpell%2C%20if%20speed%20is,magnitude%20faster%20than%20Norvig's%20algorithm.
+
+### Working
+
+First we need to understand Levenshtein distance method
+1. Replace  Drill -> drill     D replaced by d
+2. Remove   Reel -> eel        R removed
+3. Add      car-> care         e added 
+all example are 1 Levenshtein distance away.
+
+There cant be two children with same Levenshtein distance
 
 
 ![image](https://user-images.githubusercontent.com/112470914/211891899-99be6e1d-0fc3-41a6-aba9-0cb29d0317a1.png)
